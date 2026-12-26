@@ -1,0 +1,76 @@
+// Certifications data
+export const certifications = [
+  {
+    id: "developershub-achievement",
+    title: "Certificate of Achievement – Full Stack Development",
+    issuer: "DevelopersHub Corporation",
+    date: "Feb 6 – Mar 27, 2026",
+    dateLabel: "Internship period",
+    description: "Certificate of achievement for completing the six-week internship with exceptional performance.",
+    image: "/images/certificates/developershub-achievement.webp",
+  },
+  {
+    id: "itsolera-winter-internship",
+    title: "Web Development Internship – Selection",
+    issuer: "ITSOLERA",
+    date: "Winter 2026",
+    dateLabel: "Program",
+    description: "Certificate recognizing selection for the Web Development Winter Internship Program.",
+    image: "/images/certificates/itsolera-winter-internship.webp",
+  },
+  {
+    id: "codsoft-java-internship",
+    title: "Java Programming Internship",
+    issuer: "CodSoft",
+    date: "Feb 8, 2024",
+    description: "Completed a four-week virtual internship in Java programming.",
+    image: "/images/certificates/codsoft-java-internship.webp",
+  },
+  {
+    title: "Web & Mobile App Development – Participation",
+    issuer: "EVOLVVE",
+    date: "March 2023",
+    dateLabel: "Event",
+    image: "/images/certificates/evolvve.jpg",
+  },
+  {
+    title: "HTML FastTrack – 7-Day Bootcamp",
+    issuer: "MLSA",
+    date: "Aug 8, 2023",
+    image: "/images/certificates/htmlbootcamp.png",
+  },
+  {
+    title: "Introduction to Java",
+    issuer: "Sololearn",
+    date: "Nov 27, 2023",
+    image: "/images/certificates/Introduction to Java_certificate.jpg",
+  },
+  {
+    title: "Java Intermediate",
+    issuer: "Sololearn",
+    date: "Dec 17, 2023",
+    image: "/images/certificates/Java_Intermediate_certificate.jpg",
+  },
+  {
+    title: "Oracle Java + Angular",
+    issuer: "NAVTTC",
+    date: "Sep 4, 2024",
+    description: "Completed the Oracle Java + Angular course with an A+ grade. Personal identifiers are obscured in this public copy.",
+    image: "/images/certificates/navttc-public.webp",
+  },
+  {
+    title: "Journey to Data Science Mastery – Attendance",
+    issuer: "MLSA",
+    date: "2025",
+    dateLabel: "Event",
+    image: "/images/certificates/DataScienceMasteryEvent.png",
+  },
+
+  {
+    title: "MUET Model United Nations 2025 – Participation",
+    issuer: "MUETMUN",
+    date: "Feb 7–9, 2025",
+    dateLabel: "Event",
+    image: "/images/certificates/mun.jpg",
+  },
+];

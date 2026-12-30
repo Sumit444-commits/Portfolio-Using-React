@@ -67,10 +67,10 @@ const AboutSection = ({darkMode,sectionRefs,handleViewCertificate}) => {
 
                   {/* Main image */}
                   <TiltImage
-                    src="/images/heroImage.jpg"
+                    src="/images/myimage.jpg"
                     alt="Sumit Sharma"
                     darkMode={darkMode}
-                    className="w-full h-full rounded-2xl shadow-xl"
+                    className="w-full h-full rounded-2xl shadow-xl "
                   />
 
                   {/* Floating icons */}
